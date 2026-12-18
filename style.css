@@ -1,5 +1,5 @@
 
-body {background-color: #FFFFFF; color:000000;font-size:16pt;font-family:"Optima","Times New Roman", Times, serif;}
+body {background-color: #FFFFFF; color:#000000;font-size:16pt;font-family:"Optima","Times New Roman", Times, serif;}
 h1 {font-size:26pt;}
 
 #title {text-align:left; position:absolute; left:0px;
@@ -9,12 +9,11 @@ h1 {font-size:26pt;}
  visible; width 100%; margin-left:50px; visibility:visible;
  text-align:justify;}*/
 
-#container {position: relative; left:10px; top 10px; overflow:
+#container {position: relative; left:10px; overflow:
  visible;  visibility:visible;
  text-align:justify;}
 
-#menu {position:absolute; left:0px; top: 100px; width:150px;
- cursor:hand;}
+#menu {position:absolute; left:0px; top: 100px; width:150px;}
 
 /*.content {position:absolute; left:150px; top: 100px; width:
 800px; padding-left: 10px; padding-top: 10px; border-left: 1px
